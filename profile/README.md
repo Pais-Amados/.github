@@ -39,6 +39,12 @@ O idoso tem **modo simples**: ver lembretes e agenda do dia, confirmar ou adiar,
 
 ---
 
+## Design e protótipo
+
+- **Figma:** [Pais Amados — Protótipo e telas](https://www.figma.com/design/5gyCKqA1J22HacLhwDCdWd/Pais-Amados?node-id=0-1&t=S3POcnn44Su2JGo0-1)
+
+---
+
 ## Visão geral do sistema
 
 O diagrama abaixo mostra os atores (Filho principal, Filho apoio, Idosos — Pai/Mãe), a entidade **Familia** e as principais ações e funcionalidades ligadas a cada um.
